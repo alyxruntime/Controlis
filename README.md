@@ -2,6 +2,7 @@
      <img src="controlis.png" width="100px">
      <br>
      <h1>Controlis</h1>
+     <span>Let a agent control your runtime.</span>
 </div>
 
 **• Keep in mind that Controlis is Work In Progress**
