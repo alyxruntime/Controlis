@@ -1,0 +1,6 @@
+flask>=2.3
+requests>=2.31
+websocket-client>=1.6
+pywebview>=5.0
+# optional: local CPU model for the "tensorload" agent provider
+# tensorload[all]
