@@ -1,4 +1,8 @@
-# Controlis
+<div align="center">
+     <img src="controlis.png" width="100px">
+     <br>
+     <h1>Controlis</h1>
+</div>
 
 **• Keep in mind that Controlis is Work In Progress**
 
