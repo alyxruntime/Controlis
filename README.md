@@ -6,8 +6,9 @@ A desktop app (Flask inside a pywebview window) that connects to a Jupyter runti
 [alyxruntime](https://alyxruntime.github.io/) and lets an AI agent drive it: it writes cells, runs
 them on the remote kernel, reads the output and iterates.
 
-## Run
-
+## Installation
+    git clone https://github.com/alyxruntime/Controlis.git
+    cd Controlis
     pip install -r requirements.txt
     python controlis.py            # native window
     python controlis.py --browser  # or use your browser (no pywebview needed)
