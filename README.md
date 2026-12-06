@@ -1,5 +1,7 @@
 # Controlis
 
+**• Keep in mind that Controlis is Work In Progress**
+
 A desktop app (Flask inside a pywebview window) that connects to a Jupyter runtime such as
 [alyxruntime](https://alyxruntime.github.io/) and lets an AI agent drive it: it writes cells, runs
 them on the remote kernel, reads the output and iterates.
